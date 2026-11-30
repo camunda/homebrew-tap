@@ -1,8 +1,8 @@
 class C8ctl < Formula
   desc "Camunda 8 CLI"
   homepage "https://github.com/camunda/c8ctl"
-  url "https://registry.npmjs.org/@camunda8/cli/-/cli-4.6.1.tgz"
-  sha256 "c830488a30f9e84d0b9a54dea84c5b5e8ba579a34a1fcc5af18edf60876114c6"
+  url "https://registry.npmjs.org/@camunda8/cli/-/cli-4.7.0.tgz"
+  sha256 "ccc35722588603614c7e8ef86c1ee9a57055bd27b7ae22a496246bbd25f5d1c8"
   license "MIT"
 
   # `.github/workflows/update.yml` bumps url and sha256 when @camunda8/cli
