@@ -12,23 +12,23 @@ class D8ctl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/camunda/d8ctl/releases/download/v0.15.0/d8ctl-darwin-arm64"
-      sha256 "cfee43f97dd0bfe33a0859114c1762fd157ff5aa1e6aeb985dacac4e0eb2c5cb"
+      url "https://github.com/camunda/d8ctl/releases/download/v0.16.0/d8ctl-darwin-arm64"
+      sha256 "1dc337cdc437e366b5b900eca7d1b0707cb97a6d1c2f8eec5a527669febf123c"
     end
     on_intel do
-      url "https://github.com/camunda/d8ctl/releases/download/v0.15.0/d8ctl-darwin-amd64"
-      sha256 "0b2b81149284b23f24e019204f56500b1bb2c9b4541e22cf2260b8c66bb3ddd4"
+      url "https://github.com/camunda/d8ctl/releases/download/v0.16.0/d8ctl-darwin-amd64"
+      sha256 "3f1446bd2d88f6c4bcfc83d08ec8917719d8da8452791949230841f29004d6fc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/camunda/d8ctl/releases/download/v0.15.0/d8ctl-linux-arm64"
-      sha256 "6aa9ab9cafb1f5be6a4d30524d302585cdbf53b52738630052a089c074544aa3"
+      url "https://github.com/camunda/d8ctl/releases/download/v0.16.0/d8ctl-linux-arm64"
+      sha256 "4b1f9a909839e3e0eedaadc183c2bb2dccc0b4edce07a908d3eda93dceb463fb"
     end
     on_intel do
-      url "https://github.com/camunda/d8ctl/releases/download/v0.15.0/d8ctl-linux-amd64"
-      sha256 "d3e5df9003fe619948dcaba71908c4837d7ca8b9c8bbef9b08f9c9a2cf14da0f"
+      url "https://github.com/camunda/d8ctl/releases/download/v0.16.0/d8ctl-linux-amd64"
+      sha256 "8dd8529837815d2159a728409197be0837a9090fc39194fe894c23344b886082"
     end
   end
 
